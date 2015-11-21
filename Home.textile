@@ -1,1 +1,1 @@
-Find out more about aubio at "aubio.org":http://aubio.org. Check out the official wiki at "dev.aubio.org":http://dev.aubio.org.
+Find out more about aubio at "aubio.org":https://aubio.org.
